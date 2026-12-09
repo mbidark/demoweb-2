@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: pathshala21
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    disk:
+      name: pathshala-storage
+      mountPath: /var/www/storage
+      sizeGB: 1

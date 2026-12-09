@@ -1,0 +1,50 @@
+[
+    {
+        "date": "2026-12-06",
+        "title": {
+            "bn": "জানুয়ারি ব্যাচে ভর্তি চলছে",
+            "en": "January batch enrolment is open"
+        },
+        "locationId": "uttara-sector-7",
+        "body": {
+            "bn": "বিজ্ঞান ও ইংরেজি ব্যাচের আসন এবং সময় জানতে অফিসে যোগাযোগ করুন। এই ঘোষণাটি ডেমো।",
+            "en": "Contact the office for science and English batch times and availability. This notice is demo content."
+        }
+    },
+    {
+        "date": "2026-12-03",
+        "title": {
+            "bn": "অষ্টম শ্রেণির অভিভাবক বৈঠক · ১২ ডিসেম্বর",
+            "en": "Class 8 family meeting · 12 December"
+        },
+        "locationId": "uttara-sector-7",
+        "body": {
+            "bn": "শুক্রবার সন্ধ্যা ৬টায় অগ্রগতি নিয়ে আলোচনা হবে। ডেমো সময়সূচি।",
+            "en": "A progress check-in is planned for Friday at 6 pm. Demo schedule."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "title": {
+            "bn": "সাপ্তাহিক পরীক্ষা · নতুন সময়",
+            "en": "Weekly test · revised time"
+        },
+        "locationId": "uttara-sector-7",
+        "body": {
+            "bn": "SSC গণিতের সাপ্তাহিক পরীক্ষা বুধবার সন্ধ্যা ৭টায়। ডেমো নোটিশ।",
+            "en": "The SSC maths weekly test is shown for Wednesday at 7 pm. Demo notice."
+        }
+    },
+    {
+        "date": "2026-11-20",
+        "title": {
+            "bn": "শীতকালীন ক্লাসের সময়সূচি",
+            "en": "Winter class schedule"
+        },
+        "locationId": "uttara-sector-7",
+        "body": {
+            "bn": "পরিবর্তিত রুটিন অফিস থেকে সংগ্রহ করুন। এই তথ্য ডেমো।",
+            "en": "Collect the revised timetable from the office. This information is demo content."
+        }
+    }
+]

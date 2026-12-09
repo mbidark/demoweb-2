@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/about.php</loc></url>
+  <url><loc>https://example.com/courses.php</loc></url>
+  <url><loc>https://example.com/batches.php</loc></url>
+  <url><loc>https://example.com/results.php</loc></url>
+  <url><loc>https://example.com/teachers.php</loc></url>
+  <url><loc>https://example.com/events.php</loc></url>
+  <url><loc>https://example.com/admission.php</loc></url>
+  <url><loc>https://example.com/notices.php</loc></url>
+  <url><loc>https://example.com/contact.php</loc></url>
+</urlset>

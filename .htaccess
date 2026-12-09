@@ -1,0 +1,4 @@
+DirectoryIndex index.php
+
+RewriteEngine On
+RewriteRule ^(about|courses|batches|results|teachers|events|admission|notices|contact)/?$ $1.php [L]

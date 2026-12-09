@@ -1,0 +1,33 @@
+[
+    {
+        "id": "uttara-sector-7",
+        "name": {
+            "bn": "উত্তরা সেক্টর ৭",
+            "en": "Uttara Sector 7"
+        },
+        "area": {
+            "bn": "উত্তরা সেক্টর ৭, ঢাকা",
+            "en": "Uttara Sector 7, Dhaka"
+        },
+        "address": {
+            "bn": "রোড ১২, সেক্টর ৭, উত্তরা, ঢাকা · ডেমো ঠিকানা",
+            "en": "Road 12, Sector 7, Uttara, Dhaka · Demo address"
+        },
+        "phone": "",
+        "whatsapp": "",
+        "email": "",
+        "facebook": "",
+        "maps": "",
+        "mapsEmbed": "",
+        "hours": {
+            "bn": "শনিবার–বৃহস্পতিবার · বিকেল ৩টা–রাত ৯টা",
+            "en": "Saturday–Thursday · 3 pm–9 pm"
+        },
+        "bkash": "",
+        "nagad": "",
+        "paymentInstructions": {
+            "bn": "ডেমো: বাস্তব পেমেন্ট করার আগে প্রতিষ্ঠানের সঙ্গে নম্বর যাচাই করুন।",
+            "en": "Demo: confirm payment details with the institute before paying."
+        }
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "name": {
+            "bn": "মাধ্যমিক · বিজ্ঞান বিভাগ",
+            "en": "Secondary · Science"
+        },
+        "level": {
+            "bn": "অষ্টম–দশম শ্রেণি",
+            "en": "Classes 8–10"
+        },
+        "duration": {
+            "bn": "৪ মাস · প্রতি টার্ম",
+            "en": "4 months · per term"
+        },
+        "fee": {
+            "bn": "৳১,৮০০ / মাস (ডেমো)",
+            "en": "৳1,800 / month (demo)"
+        },
+        "details": {
+            "bn": "গণিত, পদার্থবিজ্ঞান ও রসায়ন—সপ্তাহে ৩ দিন, ক্লাস শেষে প্রশ্নোত্তর।",
+            "en": "Mathematics, physics and chemistry, three days a week with time for questions."
+        }
+    },
+    {
+        "name": {
+            "bn": "ইংরেজি · ভিত্তি ও লেখা",
+            "en": "English · Foundation & writing"
+        },
+        "level": {
+            "bn": "ষষ্ঠ–নবম শ্রেণি",
+            "en": "Classes 6–9"
+        },
+        "duration": {
+            "bn": "৩ মাস · প্রতি ব্যাচ",
+            "en": "3 months · per batch"
+        },
+        "fee": {
+            "bn": "৳১,২০০ / মাস (ডেমো)",
+            "en": "৳1,200 / month (demo)"
+        },
+        "details": {
+            "bn": "পাঠ অনুধাবন, দরকারি grammar এবং নিজের ভাষায় paragraph লেখার অনুশীলন।",
+            "en": "Reading comprehension, practical grammar and paragraph-writing practice."
+        }
+    },
+    {
+        "name": {
+            "bn": "প্রাথমিক যত্ন ক্লাস",
+            "en": "Primary study club"
+        },
+        "level": {
+            "bn": "তৃতীয়–পঞ্চম শ্রেণি",
+            "en": "Classes 3–5"
+        },
+        "duration": {
+            "bn": "চলমান · মাসিক",
+            "en": "Ongoing · monthly"
+        },
+        "fee": {
+            "bn": "৳৯০০ / মাস (ডেমো)",
+            "en": "৳900 / month (demo)"
+        },
+        "details": {
+            "bn": "বাংলা, ইংরেজি ও গণিতের পড়া বুঝে করা—সপ্তাহে ৪ দিন, ৮ জনের ব্যাচ।",
+            "en": "Guided Bangla, English and maths practice, four days a week in a group of eight."
+        }
+    }
+]

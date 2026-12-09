@@ -1,0 +1,48 @@
+{
+    "demoMode": true,
+    "nameBn": "পাঠশালা ২১",
+    "nameEn": "Pathshala 21",
+    "instituteType": {
+        "bn": "শিক্ষা সহায়তা কেন্দ্র",
+        "en": "Learning centre"
+    },
+    "areaBn": "উত্তরা সেক্টর ৭, ঢাকা",
+    "areaEn": "Uttara Sector 7, Dhaka",
+    "addressBn": "রোড ১২, সেক্টর ৭, উত্তরা, ঢাকা · ডেমো ঠিকানা",
+    "addressEn": "Road 12, Sector 7, Uttara, Dhaka · Demo address",
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "facebook": "",
+    "maps": "",
+    "hoursBn": "শনিবার–বৃহস্পতিবার · বিকেল ৩টা–রাত ৯টা",
+    "hoursEn": "Saturday–Thursday · 3 pm–9 pm",
+    "homeLeadBn": "শিক্ষার্থীদের জন্য ছোট ব্যাচে বিষয়ভিত্তিক ক্লাস, নিয়মিত অনুশীলন আর অভিভাবকের সঙ্গে খোলামেলা যোগাযোগ। এই সাইটের সব নাম, ঠিকানা ও তথ্য ডেমো।",
+    "homeLeadEn": "Small-group subject classes, regular practice and clear communication with families. All names, places and details on this sample site are demo content.",
+    "aboutBn": "পাঠশালা ২১ একটি কাল্পনিক শিক্ষা সহায়তা কেন্দ্র—এই ওয়েবসাইটের ডেমো কনটেন্টের জন্য তৈরি। নমুনা ধারণাটি হলো: শিক্ষার্থী যেন প্রশ্ন করতে পারে, ক্লাসের বাইরে অনুশীলনের দিকনির্দেশনা পায় এবং পরিবার নিয়মিত অগ্রগতির খবর জানে। এখানে দেখানো কোনো ঠিকানা, সময়সূচি বা পরিচিতি বাস্তব প্রতিষ্ঠানের দাবি নয়।",
+    "aboutEn": "Pathshala 21 is a fictional learning centre created for this sample website. The demo concept is a small-group classroom where students can ask questions, get practical guidance between lessons, and keep families informed about progress. None of the locations, schedules or profiles on this site represent a real institute.",
+    "imageHome": "",
+    "imageAbout": "",
+    "payment": {
+        "bkash": "",
+        "nagad": "",
+        "instructionsBn": "ডেমো: ভর্তি নিশ্চিত করার আগে প্রতিষ্ঠানের অফিস থেকে পেমেন্ট নম্বর ও রেফারেন্স পদ্ধতি যাচাই করুন।",
+        "instructionsEn": "Demo: confirm payment numbers and reference instructions with the institute before paying."
+    },
+    "color": "#ef543e",
+    "imageHomeCaption": {
+        "bn": "",
+        "en": ""
+    },
+    "imageAboutCaption": {
+        "bn": "",
+        "en": ""
+    },
+    "homeSections": {
+        "notices": true,
+        "events": true,
+        "courses": true,
+        "batches": true,
+        "results": true
+    }
+}

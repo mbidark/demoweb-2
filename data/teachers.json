@@ -1,0 +1,78 @@
+[
+    {
+        "name": {
+            "bn": "সামিয়া রহমান",
+            "en": "Samia Rahman"
+        },
+        "locationId": "uttara-sector-7",
+        "subject": {
+            "bn": "পদার্থবিজ্ঞান · রসায়ন",
+            "en": "Physics · Chemistry"
+        },
+        "experience": {
+            "bn": "৬ বছর · ডেমো তথ্য",
+            "en": "6 years · demo profile"
+        },
+        "quote": {
+            "bn": "সূত্র মুখস্থের আগে, ঘটনাটা বুঝে নিই।",
+            "en": "Before memorising a formula, let's understand what it describes."
+        }
+    },
+    {
+        "name": {
+            "bn": "তানভীর আহমেদ",
+            "en": "Tanvir Ahmed"
+        },
+        "locationId": "uttara-sector-7",
+        "subject": {
+            "bn": "গণিত",
+            "en": "Mathematics"
+        },
+        "experience": {
+            "bn": "৮ বছর · ডেমো তথ্য",
+            "en": "8 years · demo profile"
+        },
+        "quote": {
+            "bn": "কঠিন অঙ্কও ধাপে ধাপে করলে সহজ হয়।",
+            "en": "A difficult problem gets easier when we work through it one step at a time."
+        }
+    },
+    {
+        "name": {
+            "bn": "নাবিলা ইসলাম",
+            "en": "Nabila Islam"
+        },
+        "locationId": "uttara-sector-7",
+        "subject": {
+            "bn": "ইংরেজি",
+            "en": "English"
+        },
+        "experience": {
+            "bn": "৫ বছর · ডেমো তথ্য",
+            "en": "5 years · demo profile"
+        },
+        "quote": {
+            "bn": "ভুল করা শেখার অংশ—চেষ্টা থামানো নয়।",
+            "en": "Mistakes are part of learning; they are not a reason to stop trying."
+        }
+    },
+    {
+        "name": {
+            "bn": "ফারহানা নূর",
+            "en": "Farhana Noor"
+        },
+        "locationId": "uttara-sector-7",
+        "subject": {
+            "bn": "প্রাথমিক শিক্ষা",
+            "en": "Primary education"
+        },
+        "experience": {
+            "bn": "৪ বছর · ডেমো তথ্য",
+            "en": "4 years · demo profile"
+        },
+        "quote": {
+            "bn": "ছোটদের শেখায় ধৈর্য আর কৌতূহল—দুটোই জরুরি।",
+            "en": "Young learners need both patience and room to stay curious."
+        }
+    }
+]
